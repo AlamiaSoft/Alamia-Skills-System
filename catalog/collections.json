@@ -232,6 +232,44 @@
           "source": "catalog/domains/business/meeting-to-execution"
         }
       ]
+    },
+    "automation-platform": {
+      "title": "Automation Platform",
+      "description": "Specialist capabilities for building domain-agnostic automation platforms, browser discovery, workflow reconstruction and extensible execution systems.",
+      "skills": [
+        {
+          "id": "automation-platform-architecture",
+          "source": "catalog/domains/engineering/automation-platform-architecture"
+        },
+        {
+          "id": "contract-engineering",
+          "source": "catalog/domains/engineering/contract-engineering"
+        },
+        {
+          "id": "chrome-browser-discovery",
+          "source": "catalog/domains/engineering/chrome-browser-discovery"
+        },
+        {
+          "id": "workflow-reconstruction",
+          "source": "catalog/domains/engineering/workflow-reconstruction"
+        },
+        {
+          "id": "automation-domain-authoring",
+          "source": "catalog/domains/engineering/automation-domain-authoring"
+        },
+        {
+          "id": "automation-adapter-engineering",
+          "source": "catalog/domains/engineering/automation-adapter-engineering"
+        },
+        {
+          "id": "automation-security-redaction",
+          "source": "catalog/domains/engineering/automation-security-redaction"
+        },
+        {
+          "id": "automation-testing-validation",
+          "source": "catalog/domains/engineering/automation-testing-validation"
+        }
+      ]
     }
   }
 }
