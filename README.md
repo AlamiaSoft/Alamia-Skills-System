@@ -10,6 +10,7 @@ Requires Node.js 18 or newer.
 
 ```bash
 npx alamia-skills-install --product-engineering
+npx alamia-skills-install --automation-platform
 npx alamia-skills-install --engineering
 npx alamia-skills-install --seo
 npx alamia-skills-install --growth
