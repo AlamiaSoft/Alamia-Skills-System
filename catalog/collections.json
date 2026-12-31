@@ -38,6 +38,10 @@
           "source": "catalog/domains/engineering/product-engineering"
         },
         {
+          "id": "alamia-sdlc",
+          "source": "catalog/domains/engineering/alamia-sdlc"
+        },
+        {
           "id": "product-discovery",
           "source": "catalog/domains/engineering/product-discovery"
         },
