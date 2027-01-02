@@ -1,0 +1,12 @@
+{
+  "id":"alamia-sdlc",
+  "name":"Alamia SDLC",
+  "description":"Orchestrate AI-native software development through an adaptive, artifact-driven lifecycle with persistent project knowledge, specialist agents, evidence-based verification and human-controlled release gates.",
+  "domain":"product-engineering",
+  "version":"0.1.0",
+  "license":"MIT",
+  "tags":["ai-native","sdlc","software-engineering","agent-orchestration","antigravity","quality-gates","project-knowledge","model-routing"],
+  "compatibility":["agents supporting the Agent Skills SKILL.md convention","Google Antigravity"],
+  "requires":["project-knowledge-system","development-planning"],
+  "risk":"high"
+}
