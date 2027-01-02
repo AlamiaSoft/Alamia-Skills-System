@@ -46,6 +46,20 @@ Discover repository, project intent, Git state, documentation, stack, test/deplo
 
 Ask only for information that cannot safely be inferred and materially changes scope, cost, architecture, security, user-visible behavior or release risk. Label assumptions and unresolved questions.
 
+## Procedure
+Apply the lifecycle as an adaptive control loop:
+
+1. **Establish context:** inspect repository instructions, Git state, project knowledge, architecture, existing tests, CI and deployment conventions before editing.
+2. **Select workflow depth:** classify the work by impact, uncertainty, reversibility, data sensitivity and blast radius; choose the smallest profile that still provides adequate assurance.
+3. **Plan and agree:** capture intent, scope, non-goals, assumptions, acceptance criteria and material decisions. Obtain human agreement where product scope or consequential trade-offs are involved.
+4. **Design the change:** inspect the current implementation, define behavior and interfaces, identify risks and create an implementation plan with dependencies, ownership and verification.
+5. **Implement incrementally:** delegate bounded tasks where useful, protect shared-file ownership, preserve user changes and keep implementation within the agreed scope.
+6. **Verify independently:** run proportionate tests and checks, inspect actual UI behavior when relevant, review the diff and resolve blocking findings. Record exact commands and evidence; identify skipped checks.
+7. **Prepare controlled delivery:** assemble release evidence, limitations, rollback considerations and post-release checks. Obtain explicit authorization before production or other consequential actions.
+8. **Close the loop:** update canonical project knowledge, record outcomes and lessons, and create traceable follow-up work where needed.
+
+For small changes, combine steps into a lightweight inspect → plan → implement → verify flow. Do not omit a safety gate merely to shorten the workflow.
+
 ## Core lifecycle
 
 1. **PLAN — intent:** establish problem, user/business outcome, scope, non-goals, constraints and success measures.
@@ -150,6 +164,19 @@ After authorized deployment, run production smoke checks and monitor defined hea
 Update canonical project knowledge and current state; record release metadata and limitations; capture incidents and lessons; add regression tests for confirmed defects; update ADRs/standards when decisions change; convert material follow-up work into traceable intents/tasks; feed observed product and operational outcomes into discovery.
 
 An alert is a signal, not automatic authorization to change production.
+
+## Outputs
+Produce only the artifacts warranted by the selected workflow. Typical outputs include:
+
+- **Intent record:** problem, users, desired outcome, scope, non-goals, assumptions, risks and success measures.
+- **Specification/design record:** functional requirements, acceptance criteria, UX states, architecture, interfaces, data/security considerations and relevant ADRs.
+- **Implementation plan:** dependency-aware work slices, owners, affected components, risks, checkpoints and verification strategy.
+- **Working change:** source/configuration/documentation updates and associated migrations or integration changes, kept within approved scope.
+- **Verification record:** exact commands and environments, test/build/lint/type-check results, review findings, evidence, skipped checks and residual risks.
+- **Release record:** commit/version, change summary, CI/staging evidence, known limitations, approvals, rollback plan and post-deployment checks.
+- **Knowledge and handoff update:** current state, decisions, lessons, unresolved work and links to canonical project records.
+
+Use the templates in `templates/` where appropriate. Keep project knowledge in the existing canonical system rather than creating duplicate records. Never fabricate an artifact, approval, test result or evidence; mark unavailable items as not verified or blocked.
 
 ## Specialist roles
 Roles are logical capabilities, not a requirement for many always-running agents.
